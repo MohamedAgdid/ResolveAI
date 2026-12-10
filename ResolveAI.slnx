@@ -5,4 +5,7 @@
     <Project Path="src/ResolveAI.Domain/ResolveAI.Domain.csproj" />
     <Project Path="src/ResolveAI.Infrastructure/ResolveAI.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ResolveAI.UnitTests/ResolveAI.UnitTests.csproj" />
+  </Folder>
 </Solution>
